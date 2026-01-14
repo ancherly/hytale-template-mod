@@ -1,0 +1,22 @@
+{
+  "Group": "com.template",
+  "Name": "HytaleTemplate",
+  "Version": "0.0.1",
+  "Description": "Main Template for Hytale Plugin Development",
+  "Authors": [
+    {
+      "Name": "Eduardo Sanchez"
+    }
+  ],
+  "Website": "com.template",
+  "ServerVersion": "*",
+  "Dependencies": {
+
+  },
+  "OptionalDependencies": {
+
+  },
+  "DisabledByDefault": false,
+  "Main": "com.template.plugin.MainPlugin",
+  "IncludesAssetPack": true
+}
